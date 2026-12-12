@@ -4,9 +4,9 @@
 
 # Hey, I'm Dada Khalandar 👋
 
-### Python Developer · AI & Generative AI Enthusiast
+### Python Developer | Aspiring AI Engineer
 
-Building useful software with Python and exploring how AI can make applications smarter.
+I build with Python, strengthen backend engineering fundamentals, and explore practical ways to bring Generative AI into useful applications.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-khalandar-35ba6528b/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khalandarqazi@gmail.com)
@@ -17,48 +17,46 @@ Building useful software with Python and exploring how AI can make applications 
 
 ---
 
-## 🧠 About Me
+## 👨‍💻 About Me
 
-- 💻 Python Developer focused on writing practical, maintainable code.
-- 🤖 Interested in Artificial Intelligence, Generative AI, and LLM-powered applications.
-- ⚙️ Building my foundation in backend development, APIs, and automation.
-- 🌱 Continuously learning and turning concepts into hands-on projects.
-- 🎯 Goal: Build reliable, real-world applications that solve meaningful problems.
+- Currently working as a **Python Developer at Access Automation**.
+- Focused on writing clean Python code and developing reliable backend applications.
+- Interested in **AI engineering, Generative AI, and LLM-powered products**.
+- Learning by building, experimenting, debugging, and improving practical projects.
+- Based in **Bengaluru, India**.
 
-## 🔬 AI & GenAI — Currently Exploring
+## 🧰 Core Technologies
 
-- Large Language Model (LLM) applications and APIs
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+## 🤖 AI & Generative AI Focus
+
+I'm developing practical skills in:
+
+- LLM APIs and application integration
 - Prompt engineering and structured outputs
 - Retrieval-Augmented Generation (RAG)
 - Embeddings and vector search
-- Testing and evaluating AI-generated responses
+- LLM response testing and evaluation
+- Building AI features with Python backends
 
-*These are active learning areas; I aim to demonstrate them through practical projects.*
+*These are learning and project areas, not claims of production-level expertise.*
 
-## 🛠️ Tech Stack
+## 🚀 What I Aim to Build
 
-**Languages & Backend**
+- **AI-powered applications** — useful tools that solve clear, real-world problems.
+- **LLM + RAG systems** — applications that retrieve relevant information and generate grounded responses.
+- **Python backend services** — clean APIs, automation, and maintainable application logic.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+I keep project descriptions tied to what is actually implemented. Check my repositories for the latest code and progress.
 
-**Web & Data**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## 📊 GitHub at a Glance
+## 📈 GitHub Activity
 
 <div align="center">
 
@@ -74,8 +72,10 @@ Building useful software with Python and exploring how AI can make applications 
 
 <div align="center">
 
-### 💬 Let's Connect and Build Something Meaningful
+### 🤝 Let's Connect
 
-Open to learning, collaboration, and opportunities in Python development and AI engineering.
+Interested in Python development, AI engineering, learning, and collaborating on meaningful software.
+
+**Thanks for visiting my profile!**
 
 </div>
