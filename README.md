@@ -1,81 +1,87 @@
-<!-- Profile README for DadaKhalandar24 -->
+<!-- Modern AI-focused GitHub profile README -->
 
 <div align="center">
 
-# Hey, I'm Dada Khalandar 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F172A,45:312E81,100:06B6D4&text=Dada%20Khalandar&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Python%20Developer%20%7C%20Aspiring%20AI%20Engineer&descAlignY=60&descSize=18" alt="Dada Khalandar profile banner" />
 
-### Python Developer | Aspiring AI Engineer
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+with+Python+%F0%9F%90%8D;Exploring+Generative+AI+%26+LLMs+%F0%9F%A4%96;Learning+RAG+and+AI+Application+Development;Turning+ideas+into+useful+software+%E2%9A%A1" alt="Animated introduction" />
+</a>
 
-I build with Python, strengthen backend engineering fundamentals, and explore practical ways to bring Generative AI into useful applications.
+<p>
+  <a href="https://github.com/DadaKhalandar24"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <a href="./portfolio/index.html"><img src="https://img.shields.io/badge/Portfolio-Explore-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dada-khalandar-35ba6528b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:khalandarqazi@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-BE123C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-65E6D0?style=for-the-badge&logo=vercel&logoColor=black)](./portfolio/index.html)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DadaKhalandar24)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-khalandar-35ba6528b/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khalandarqazi@gmail.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=DadaKhalandar24&style=flat-square&color=blueviolet)
+![Profile views](https://komarev.com/ghpvc/?username=DadaKhalandar24&style=flat-square&color=0891b2)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-- Currently working as a **Python Developer at Access Automation**.
-- Focused on writing clean Python code and developing reliable backend applications.
-- Interested in **AI engineering, Generative AI, and LLM-powered products**.
-- Learning by building, experimenting, debugging, and improving practical projects.
-- Based in **Bengaluru, India**.
+I'm a **Python Developer** at Access Automation, based in **Bengaluru, India**, building my skills toward AI engineering.
 
-## 🧰 Core Technologies
+- 🐍 Focused on Python, backend development, and writing maintainable code.
+- 🤖 Exploring Generative AI and practical LLM-powered applications.
+- 🔎 Learning how RAG, embeddings, and vector search fit into real products.
+- 🧪 Interested in testing, evaluation, and making AI applications more reliable.
+- 🚀 I learn by building, experimenting, and improving real projects.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+> **My approach:** Learn the fundamentals, build useful things, test them, and keep improving.
 
-## 🤖 AI & Generative AI Focus
-
-I'm developing practical skills in:
-
-- LLM APIs and application integration
-- Prompt engineering and structured outputs
-- Retrieval-Augmented Generation (RAG)
-- Embeddings and vector search
-- LLM response testing and evaluation
-- Building AI features with Python backends
-
-*These are learning and project areas, not claims of production-level expertise.*
-
-## 🚀 What I Aim to Build
-
-- **AI-powered applications** — useful tools that solve clear, real-world problems.
-- **LLM + RAG systems** — applications that retrieve relevant information and generate grounded responses.
-- **Python backend services** — clean APIs, automation, and maintainable application logic.
-
-Project descriptions and links will reflect implementations that are actually completed and published.
-
-## 🌐 Portfolio
-
-I've added a responsive personal portfolio website to this repository.
-
-- [Open portfolio HTML](./portfolio/index.html)
-- [View portfolio source](https://github.com/DadaKhalandar24/DadaKhalandar24/blob/main/portfolio/index.html)
-
-The portfolio includes an introduction, technology toolkit, AI learning focus, and contact links. It is stored as a standalone website; publishing it as a live GitHub Pages site requires enabling Pages for this repository.
-
-## 📈 GitHub Activity
+## 🧠 AI & Engineering Focus
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DadaKhalandar24&show_icons=true&theme=tokyonight&hide_border=true)
+| Python & Backend | Generative AI | Engineering |
+|:---:|:---:|:---:|
+| Python | LLM APIs | REST APIs |
+| FastAPI | Prompt Engineering | Git & GitHub |
+| API Integration | RAG Concepts | Testing & Debugging |
+| Backend Fundamentals | Embeddings & Vector Search | Maintainable Code |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DadaKhalandar24&layout=compact&theme=tokyonight&hide_border=true)
+</div>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=DadaKhalandar24&theme=tokyonight&hide_border=true)
+## 🛠️ Technology Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode&theme=dark" alt="Python, FastAPI, Git, GitHub and VS Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative%20AI-Exploring-7C3AED?style=flat-square" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/LLM%20Applications-Learning-2563EB?style=flat-square" alt="LLM applications" />
+  <img src="https://img.shields.io/badge/RAG%20%26%20Embeddings-Learning-0F766E?style=flat-square" alt="RAG and embeddings" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-Practicing-B45309?style=flat-square" alt="Prompt engineering" />
+</p>
+
+## 🚀 What I'm Building Toward
+
+- **AI-powered applications** that solve specific, useful problems.
+- **LLM + RAG workflows** that retrieve relevant context for grounded responses.
+- **Python backend services** with clean APIs and reliable application logic.
+- **Automated quality checks** that help catch issues early.
+
+*I distinguish between technologies I'm actively learning and skills demonstrated in completed projects.*
+
+## 🌐 Portfolio
+
+Explore my work and introduction: **[Open my portfolio](./portfolio/index.html)**
+
+## 📊 GitHub Snapshot
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DadaKhalandar24&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DadaKhalandar24&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=DadaKhalandar24&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DadaKhalandar24&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -85,8 +91,10 @@ The portfolio includes an introduction, technology toolkit, AI learning focus, a
 
 ### 🤝 Let's Connect
 
-Interested in Python development, AI engineering, learning, and collaborating on meaningful software.
+I'm interested in Python development, AI engineering, and collaborating on meaningful software.
 
-**Thanks for visiting my profile!**
+**Thanks for stopping by!** ✨
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:06B6D4,50:312E81,100:0F172A" alt="" />
 
 </div>
