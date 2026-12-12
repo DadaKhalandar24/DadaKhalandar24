@@ -32,13 +32,19 @@ I enjoy exploring how Generative AI can solve real problems, developing backend 
 
 **Exploring:** LLM APIs · Prompt Engineering · RAG · Embeddings · Vector Search
 
-## Selected project
+## Selected AI projects
 
-### [E-commerce Full Stack](https://github.com/DadaKhalandar24/ecommerce-full-stack)
+### [AIScreen — AI-Powered Role-Based Candidate Screening](https://github.com/DadaKhalandar24/AI-powered-role-based-candidate-screening-system)
 
-Explore the source code and implementation in this repository.
+A candidate screening platform that uses resume skill extraction, role-specific RAG retrieval, and dynamically generated technical interview questions. Includes adaptive question difficulty and asynchronous answer evaluation.
 
-More projects will be featured here as they are completed and published.
+**Technologies:** Python · FastAPI · React · ChromaDB · Google Gemini
+
+### [AI Movie Recommendation App](https://github.com/DadaKhalandar24/movie-recommender-app)
+
+A web application that generates movie recommendations from user preferences using the OpenAI API, with a persistent history of recommendations.
+
+**Technologies:** React · Node.js · Fastify · OpenAI API · SQLite
 
 ## GitHub activity
 
