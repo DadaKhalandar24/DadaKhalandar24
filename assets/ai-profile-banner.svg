@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Dada Khalandar — Python developer and AI engineering</title>
+<desc id="desc">Warm editorial banner with a neural network illustration and a Python and AI engineering introduction.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F2E8"/><stop offset="1" stop-color="#EDE5D7"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D96C4A"/><stop offset="1" stop-color="#B94B36"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#D8D0C3" stroke-width="1" opacity=".55"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="22" fill="url(#paper)"/>
+<rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+<path d="M0 276H1200" stroke="#C9BFAF" stroke-width="1"/>
+<rect x="54" y="48" width="7" height="224" rx="3.5" fill="url(#accent)"/>
+<text x="91" y="82" fill="#A34D38" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING • EXPERIMENT • BUILD</text>
+<text x="88" y="157" fill="#202A25" font-family="Georgia,serif" font-size="62" font-weight="700" letter-spacing="-2">Dada Khalandar</text>
+<text x="92" y="202" fill="#47564D" font-family="Arial,Helvetica,sans-serif" font-size="25">Python Developer  /  AI Engineering Enthusiast</text>
+<text x="92" y="247" fill="#6D756C" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="1">BENGALURU, INDIA  ·  BUILDING WITH CURIOSITY</text>
+<g transform="translate(900 165)">
+  <path d="M-90 -52L0 -92L92 -45L90 52L0 94L-92 47Z" fill="none" stroke="#C9BFAF" stroke-width="2"/>
+  <path d="M-90 -52L-24 -18L0 -92M-24 -18L70 -4L92 -45M-24 -18L-55 62L0 94M-24 -18L0 36L90 52M0 36L70 -4M-55 62L0 36" fill="none" stroke="#B6A999" stroke-width="2"/>
+  <path d="M-24 -18L0 36L70 -4" fill="none" stroke="#D96C4A" stroke-width="4"/>
+  <g fill="#F7F2E8" stroke="#D96C4A" stroke-width="4">
+    <circle cx="-90" cy="-52" r="10"/><circle cx="0" cy="-92" r="10"/><circle cx="92" cy="-45" r="10"/>
+    <circle cx="70" cy="-4" r="12"/><circle cx="90" cy="52" r="10"/><circle cx="0" cy="94" r="10"/>
+    <circle cx="-55" cy="62" r="10"/><circle cx="-92" cy="47" r="10"/>
+  </g>
+  <circle cx="-24" cy="-18" r="15" fill="#D96C4A"/>
+  <circle cx="0" cy="36" r="11" fill="#566B56"/>
+</g>
+<text x="1110" y="302" text-anchor="end" fill="#8C8376" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2">01 / PROFILE</text>
+</svg>
