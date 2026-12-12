@@ -8,7 +8,7 @@ Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/dada-khalandar-35ba65
 
 ## Profile
 
-I'm a Python Developer at **Access Automation**, focused on strengthening my software engineering fundamentals and growing toward AI engineering.
+I'm a Python Developer focused on strengthening my software engineering fundamentals and growing toward AI engineering.
 
 I enjoy building practical software, understanding backend systems, and exploring how Generative AI can solve real problems. I value readable code, thoughtful engineering, continuous learning, and useful outcomes.
 
