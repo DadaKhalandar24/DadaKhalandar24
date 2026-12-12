@@ -47,10 +47,6 @@ More projects will be featured here as they are completed and published.
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DadaKhalandar24&layout=compact&hide_border=true" alt="Most used languages" />
 </p>
 
-<p>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DadaKhalandar24&hide_border=true" alt="GitHub contribution activity" />
-</p>
-
 ## Let's connect
 
 I'm open to connecting with developers, learning from the community, and discussing AI engineering, Generative AI, and backend development.
