@@ -1,6 +1,6 @@
 # Dada Khalandar
 
-**Python Developer | Aspiring AI Engineer**
+**AI Engineer | Generative AI · LLM Applications · Python**
 
 Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/dada-khalandar-35ba6528b/) · [GitHub](https://github.com/DadaKhalandar24) · [Email](mailto:khalandarqazi@gmail.com)
 
@@ -8,16 +8,16 @@ Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/dada-khalandar-35ba65
 
 ## Profile
 
-I'm a Python Developer focused on strengthening my software engineering fundamentals and growing toward AI engineering.
+I'm an AI Engineer focused on building practical AI applications and strengthening the engineering foundations behind them.
 
-I enjoy building practical software, understanding backend systems, and exploring how Generative AI can solve real problems. I value readable code, thoughtful engineering, continuous learning, and useful outcomes.
+I enjoy exploring how Generative AI can solve real problems, developing backend services, and turning ideas into useful software. I value readable code, thoughtful engineering, continuous learning, and reliable outcomes.
 
 ## Current focus
 
+- **AI engineering:** LLM applications, prompt design, and structured outputs
+- **Retrieval-augmented generation:** embeddings, retrieval workflows, and vector search
 - **Python:** problem solving, clean code, debugging, and maintainable applications
 - **Backend:** FastAPI, REST APIs, and service development
-- **Generative AI:** LLM applications, prompt design, and structured outputs
-- **RAG:** embeddings, retrieval workflows, and vector search
 - **Engineering quality:** automated testing and reliable development practices
 
 ## Technologies
@@ -30,7 +30,7 @@ I enjoy building practical software, understanding backend systems, and explorin
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
-**Currently exploring:** LLM APIs · Prompt Engineering · RAG · Embeddings · Vector Search
+**Exploring:** LLM APIs · Prompt Engineering · RAG · Embeddings · Vector Search
 
 ## Selected project
 
@@ -53,7 +53,7 @@ More projects will be featured here as they are completed and published.
 
 ## Let's connect
 
-I'm open to connecting with developers, learning from the community, and discussing Python, backend engineering, and practical AI applications.
+I'm open to connecting with developers, learning from the community, and discussing AI engineering, Generative AI, and backend development.
 
 [LinkedIn](https://www.linkedin.com/in/dada-khalandar-35ba6528b/) · [Email](mailto:khalandarqazi@gmail.com)
 
