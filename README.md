@@ -8,6 +8,8 @@
 
 I build with Python, strengthen backend engineering fundamentals, and explore practical ways to bring Generative AI into useful applications.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-65E6D0?style=for-the-badge&logo=vercel&logoColor=black)](./portfolio/index.html)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DadaKhalandar24)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-khalandar-35ba6528b/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khalandarqazi@gmail.com)
 
@@ -54,7 +56,16 @@ I'm developing practical skills in:
 - **LLM + RAG systems** — applications that retrieve relevant information and generate grounded responses.
 - **Python backend services** — clean APIs, automation, and maintainable application logic.
 
-I keep project descriptions tied to what is actually implemented. Check my repositories for the latest code and progress.
+Project descriptions and links will reflect implementations that are actually completed and published.
+
+## 🌐 Portfolio
+
+I've added a responsive personal portfolio website to this repository.
+
+- [Open portfolio HTML](./portfolio/index.html)
+- [View portfolio source](https://github.com/DadaKhalandar24/DadaKhalandar24/blob/main/portfolio/index.html)
+
+The portfolio includes an introduction, technology toolkit, AI learning focus, and contact links. It is stored as a standalone website; publishing it as a live GitHub Pages site requires enabling Pages for this repository.
 
 ## 📈 GitHub Activity
 
